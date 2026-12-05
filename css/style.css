@@ -104,7 +104,7 @@ main::before{
 .hero-slide.active{ opacity:1; transform:scale(1); }
 .hero-scrim{ position:absolute; inset:0; background:linear-gradient(90deg, var(--void) 42%, rgba(10,10,11,0) 66%), linear-gradient(0deg, var(--void), transparent 22%); }
 .hero-content{ position:relative; z-index:2; padding:90px var(--edge) 40px; width:min(660px,100%); }
-.eyebrow{ font:12px var(--font-mono); letter-spacing:.32em; text-transform:uppercase; color:var(--gold); margin:0 0 22px; }
+.eyebrow{ font:12px var(--font-mono); letter-spacing:.32em; text-transform:uppercase; color:#fff; text-shadow:0 2px 12px rgba(0,0,0,.55); margin:0 0 22px; }
 .hero-title{ margin:0; line-height:0; }
 .hero-title img{ width:100%; max-width:540px; }
 .hero-sub{ font-size:clamp(16px,1.7vw,20px); margin:28px 0 0; max-width:440px; line-height:1.5; }
@@ -292,3 +292,4 @@ main::before{
   html{ scroll-behavior:auto; }
   *,*::before,*::after{ animation:none !important; transition:none !important; }
 }
+                
